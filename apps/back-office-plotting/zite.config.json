@@ -1,0 +1,12 @@
+{
+  "id": "624j8mbvqi",
+  "accessMode": "external",
+  "authentication": {
+    "signup": "disabled",
+    "authenticationMethods": { "emailSignIn": true, "googleSignIn": false, "sso": false }
+  },
+  "envVars": {
+    "ZITE_PLOTTINGAPI": {},
+    "ZITE_PLOTTINGURL": {}
+  }
+}
