@@ -1,0 +1,8 @@
+{
+  "id": "kynkacrckc",
+  "accessMode": "external",
+  "envVars": {
+    "ZITE_PLOTTINGAPI": {},
+    "ZITE_PLOTTINGURL": {}
+  }
+}
